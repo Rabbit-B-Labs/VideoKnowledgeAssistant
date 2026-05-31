@@ -1,0 +1,2 @@
+"""Local transcription worker."""
+

@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+dist/
+build/*.spec
+Sessions/*
+!Sessions/.gitkeep
+test_capture.wav
+.pytest_cache/

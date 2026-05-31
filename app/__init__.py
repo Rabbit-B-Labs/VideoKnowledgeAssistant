@@ -1,0 +1,2 @@
+"""VideoKnowledgeAssistant desktop app package."""
+
