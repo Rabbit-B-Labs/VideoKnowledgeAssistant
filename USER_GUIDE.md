@@ -18,7 +18,7 @@ After that, use the `VideoKnowledgeAssistant` shortcut on your Desktop.
 
 ## Minimize the App
 
-Click `Minimize` on the toolbar. Reopen it from the Windows taskbar.
+Use the normal Windows minimize button in the title bar. Reopen it from the Windows taskbar.
 
 ## Load the Browser Extension
 

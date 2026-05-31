@@ -26,7 +26,12 @@ if QWidget is not object:
         def __init__(self):
             super().__init__()
             self.setWindowTitle("VideoKnowledgeAssistant")
-            self.setWindowFlags(Qt.WindowStaysOnTopHint | Qt.Tool)
+            self.setWindowFlags(
+                Qt.Window
+                | Qt.WindowStaysOnTopHint
+                | Qt.WindowMinimizeButtonHint
+                | Qt.WindowCloseButtonHint
+            )
             self.setFixedWidth(230)
             self.session = SessionManager()
             self.notes = NotesManager(self.session)
@@ -43,7 +48,6 @@ if QWidget is not object:
             self.screenshot_btn = QPushButton("Screenshot")
             self.bookmark_btn = QPushButton("Important")
             self.stop_btn = QPushButton("Stop Session")
-            self.minimize_btn = QPushButton("Minimize")
 
             layout = QVBoxLayout(self)
             layout.addWidget(self.status)
@@ -53,7 +57,6 @@ if QWidget is not object:
                 self.screenshot_btn,
                 self.bookmark_btn,
                 self.stop_btn,
-                self.minimize_btn,
             ]:
                 layout.addWidget(button)
 
@@ -62,7 +65,6 @@ if QWidget is not object:
             self.screenshot_btn.clicked.connect(self.capture_screenshot)
             self.bookmark_btn.clicked.connect(self.add_bookmark)
             self.stop_btn.clicked.connect(self.stop_session)
-            self.minimize_btn.clicked.connect(self.showMinimized)
 
         def enable_recording(self) -> None:
             folder = self.session.start()

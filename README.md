@@ -35,6 +35,8 @@ You can also double-click:
 Start_VideoKnowledgeAssistant.cmd
 ```
 
+After the first setup completes, this launcher starts the app in the background, so PowerShell does not need to stay open.
+
 To create a Desktop shortcut, run:
 
 ```powershell
