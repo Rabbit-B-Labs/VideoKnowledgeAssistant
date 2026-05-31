@@ -43,10 +43,18 @@ if QWidget is not object:
             self.screenshot_btn = QPushButton("Screenshot")
             self.bookmark_btn = QPushButton("Important")
             self.stop_btn = QPushButton("Stop Session")
+            self.minimize_btn = QPushButton("Minimize")
 
             layout = QVBoxLayout(self)
             layout.addWidget(self.status)
-            for button in [self.enable_btn, self.disable_btn, self.screenshot_btn, self.bookmark_btn, self.stop_btn]:
+            for button in [
+                self.enable_btn,
+                self.disable_btn,
+                self.screenshot_btn,
+                self.bookmark_btn,
+                self.stop_btn,
+                self.minimize_btn,
+            ]:
                 layout.addWidget(button)
 
             self.enable_btn.clicked.connect(self.enable_recording)
@@ -54,6 +62,7 @@ if QWidget is not object:
             self.screenshot_btn.clicked.connect(self.capture_screenshot)
             self.bookmark_btn.clicked.connect(self.add_bookmark)
             self.stop_btn.clicked.connect(self.stop_session)
+            self.minimize_btn.clicked.connect(self.showMinimized)
 
         def enable_recording(self) -> None:
             folder = self.session.start()

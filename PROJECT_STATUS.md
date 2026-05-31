@@ -18,6 +18,7 @@ Phase 12 complete: MVP application, extension, scripts, docs, and basic verifica
 - Added optional local Ollama summary generation with graceful skip.
 - Added run script, build script, README, user guide, testing checklist, and tests.
 - Fixed app launch path so `run_app.ps1` starts with `python -m app.main`.
+- Added Minimize button, double-click launcher, and Desktop shortcut creator.
 
 ## Pending Tasks
 

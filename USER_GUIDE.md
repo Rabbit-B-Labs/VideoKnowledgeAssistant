@@ -3,8 +3,22 @@
 ## Start the App
 
 1. Open PowerShell in `VideoKnowledgeAssistant`.
-2. Run `.\run_app.ps1`.
+2. Run `.\run_app.ps1`, or double-click `Start_VideoKnowledgeAssistant.cmd`.
 3. A small always-on-top toolbar will open.
+
+## Add a Desktop Shortcut
+
+Run this once from the `VideoKnowledgeAssistant` folder:
+
+```powershell
+.\create_desktop_shortcut.ps1
+```
+
+After that, use the `VideoKnowledgeAssistant` shortcut on your Desktop.
+
+## Minimize the App
+
+Click `Minimize` on the toolbar. Reopen it from the Windows taskbar.
 
 ## Load the Browser Extension
 
@@ -43,4 +57,3 @@ Run:
 ```
 
 The packaged app will be created in `dist\VideoKnowledgeAssistant`.
-

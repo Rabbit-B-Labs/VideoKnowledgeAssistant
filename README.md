@@ -29,6 +29,18 @@ Files:
 
 The script creates `.venv`, installs requirements, and starts the desktop toolbar with `python -m app.main`.
 
+You can also double-click:
+
+```text
+Start_VideoKnowledgeAssistant.cmd
+```
+
+To create a Desktop shortcut, run:
+
+```powershell
+.\create_desktop_shortcut.ps1
+```
+
 ## Browser Extension
 
 1. Open Chrome or Brave.
@@ -50,7 +62,3 @@ No transcript, screenshot, audio, metadata, or note data is uploaded by this app
 ## Limitations
 
 The application requires Windows audio and transcription dependencies for full recording/transcription. If PyAudioWPatch or Faster-Whisper is missing or unsupported on the machine, the toolbar still runs and records screenshots/bookmarks, but audio/transcription status is shown as limited.
-
-## License
-
-This project is licensed under the MIT License. See `LICENSE` for details.
